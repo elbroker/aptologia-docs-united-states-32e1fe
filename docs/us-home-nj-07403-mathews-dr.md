@@ -1,0 +1,11 @@
+# Mathews Dr, Bloomingdale, NJ 07403: Homes & Values
+
+> 4 homes on Mathews Dr, Bloomingdale, NJ 07403. Median assessed value: $269,200. Built between 1881 and 1910.
+
+## Highlights
+
+1. 4 homes on Mathews Dr, Bloomingdale, NJ 07403. Median assessed value: $269,200. Built between 1881 and 1910.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/nj/07403/mathews-dr](https://www.aptologia.com/us/home/nj/07403/mathews-dr)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

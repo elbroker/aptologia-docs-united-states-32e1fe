@@ -1,0 +1,14 @@
+# Rivergrove, OR Population 2025: 536
+
+> Rivergrove, OR had 536 residents on July 1, 2025, down 1.7% (9) since 2020. It ranks 277 by population in Oregon.
+
+## At a glance
+
+1. Is Rivergrove growing? No. It lost 9 people from 2020 to 2025, −1.7%.
+2. What is the median household income in Rivergrove? $212,898 a year.
+3. Rivergrove, OR had 536 residents on July 1, 2025, down 1.7% (9) since 2020. It ranks 277 by population in Oregon.
+4. What is the population of Rivergrove, OR? 536 as of July 1, 2025.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/population/rivergrove-or](https://www.aptologia.com/us/population/rivergrove-or)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
