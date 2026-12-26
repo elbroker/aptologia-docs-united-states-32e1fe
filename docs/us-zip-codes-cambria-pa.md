@@ -1,0 +1,12 @@
+# Cambria, PA ZIP Codes: Map and List of All 2
+
+> Cambria has 2 ZIP codes, from 15927 to 15948. The one with the most people is 15927, with 846.
+
+## Key findings
+
+1. Cambria has 2 ZIP codes, from 15927 to 15948. The one with the most people is 15927, with 846.
+2. What is the ZIP code for Cambria, PA? It depends on the address: there are 2. The ones with the most people are 15927, 15948.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-codes/cambria-pa](https://www.aptologia.com/us/zip-codes/cambria-pa)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

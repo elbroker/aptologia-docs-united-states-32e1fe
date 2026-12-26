@@ -1,0 +1,12 @@
+# Winfield, TN ZIP Code: 37892 (Map)
+
+> The ZIP code for Winfield, TN is 37892, in Scott County. 1,631 people live in it.
+
+## Data summary
+
+1. What is the ZIP code for Winfield, TN? 37892.
+2. The ZIP code for Winfield, TN is 37892, in Scott County. 1,631 people live in it.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-codes/winfield-tn](https://www.aptologia.com/us/zip-codes/winfield-tn)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

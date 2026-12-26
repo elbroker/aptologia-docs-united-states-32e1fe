@@ -1,0 +1,12 @@
+# 131 4+ Bedroom Apartments for Rent in Pembroke Pines, FL
+
+> 4+ Bedroom Apartments for Rent in Pembroke Pines, FL: 131 listings, from $3,325. Median $4,750/mo. Prices in USD per month. Figures from active listings,…
+
+## What the data shows
+
+1. What is the median rent of 4+ bedroom apartments for rent in Pembroke Pines, FL? There are 131 4+ bedroom apartments for rent in Pembroke Pines, FL today. The median rent is $4,750 per month; 8 in 10 are between $3,700 and $6,900. Per sq ft: $2.06.
+2. How many 4+ bedroom apartments for rent in Pembroke Pines, FL are there? 131 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/pembroke-pines-fl/4-bedrooms](https://www.aptologia.com/us/rent/pembroke-pines-fl/4-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
