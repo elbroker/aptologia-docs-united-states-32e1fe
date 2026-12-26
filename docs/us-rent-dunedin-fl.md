@@ -1,0 +1,14 @@
+# Apartments for Rent in Dunedin, FL: 186 from $1,210
+
+> 186 rentals in Dunedin, FL, from $1,210. Median rent $1,998/month. Photos, beds, size and price, updated daily.
+
+## At a glance
+
+1. 186 rentals in Dunedin, FL, from $1,210. Median rent $1,998/month. Photos, beds, size and price, updated daily.
+2. How much does it cost to rent in Dunedin, FL? There are 186 apartments in Dunedin, FL for rent today, houses included. The median rent is $1,998 per month; 8 in 10 are between $1,340 and $3,000. Per sq ft: $1.94.
+3. How many rentals are there in Dunedin, FL? 186 active listings as of December 18, 2026, without duplicates.
+4. How much does it cost by number of bedrooms in Dunedin, FL? 1 bedroom: $1,505/mo (48); 2 bedrooms: $1,909/mo (81); 3 bedrooms: $2,800/mo (48).
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/dunedin-fl](https://www.aptologia.com/us/rent/dunedin-fl)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

@@ -1,0 +1,14 @@
+# Cohoes, NY Population 2025: 18,518
+
+> Cohoes, NY had 18,518 residents on July 1, 2025, up 2.2% (397) since 2020. It ranks 132 by population in New York.
+
+## Key findings
+
+1. Is Cohoes growing? Yes. It gained 397 people from 2020 to 2025, +2.2%.
+2. What is the median household income in Cohoes? $61,145 a year.
+3. Cohoes, NY had 18,518 residents on July 1, 2025, up 2.2% (397) since 2020. It ranks 132 by population in New York.
+4. What is the population of Cohoes, NY? 18,518 as of July 1, 2025.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/population/cohoes-ny](https://www.aptologia.com/us/population/cohoes-ny)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

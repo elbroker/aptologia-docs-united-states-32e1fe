@@ -1,0 +1,12 @@
+# 27 Section 8 Apartments for Rent in ZIP 01610 (Worcester area)
+
+> Section 8 Apartments for Rent in ZIP 01610 (Worcester area): 27 listings, from $1,530. Median $2,300/mo. Prices in USD per month. Figures from active…
+
+## Highlights
+
+1. How many section 8 apartments for rent in ZIP 01610 (Worcester area) are there? 27 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of section 8 apartments for rent in ZIP 01610 (Worcester area)? There are 27 section 8 apartments for rent in ZIP 01610 (Worcester area) today. The median rent is $2,300 per month; 8 in 10 are between $1,600 and $2,654. Per sq ft: $1.77.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/worcester-ma/01610/section-8](https://www.aptologia.com/us/rent/worcester-ma/01610/section-8)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

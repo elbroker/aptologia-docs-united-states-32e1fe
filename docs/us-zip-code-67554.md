@@ -1,0 +1,15 @@
+# 67554 ZIP Code: Lyons, KS Map, Rent and Income
+
+> 67554 is a ZIP code in Lyons, Rice County, Kansas. 4,048 people live there, with a typical household income of $64,125. The typical rent is $760 a month.
+
+## Data summary
+
+1. How big is ZIP code 67554? It covers about 176 square miles.
+2. 67554 is a ZIP code in Lyons, Rice County, Kansas. 4,048 people live there, with a typical household income of $64,125. The typical rent is $760 a month.
+3. What city is ZIP code 67554 in? 67554 is in Lyons, Kansas.
+4. What county is 67554 in? Most of it is in Rice County, Kansas.
+5. How much is property tax in 67554? The median is $1,630 a year, or 1.51% of the value of a typical home. In Kansas it is 1.29%.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-code/67554](https://www.aptologia.com/us/zip-code/67554)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

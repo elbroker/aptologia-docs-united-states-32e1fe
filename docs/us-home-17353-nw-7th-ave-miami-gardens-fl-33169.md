@@ -1,0 +1,15 @@
+# 17353 NW 7th Ave, Miami Gardens, FL 33169: Value & Last Sale
+
+> 17353 NW 7th Ave, Miami Gardens, FL 33169 is a 117,776 sq ft apartment building built in 2012. It last sold in January 2012 for $1,750,000.
+
+## Key figures
+
+1. How much is 17353 NW 7th Ave worth? Its assessed value is $4,950,000. The price it sells for can be different.
+2. When was 17353 NW 7th Ave built? It was built in 2012.
+3. What ZIP code is 17353 NW 7th Ave in? ZIP code 33169, in Miami-Dade County.
+4. 17353 NW 7th Ave, Miami Gardens, FL 33169 is a 117,776 sq ft apartment building built in 2012. It last sold in January 2012 for $1,750,000.
+5. When was 17353 NW 7th Ave last sold? In January 2012, for $1,750,000.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/17353-nw-7th-ave-miami-gardens-fl-33169](https://www.aptologia.com/us/home/17353-nw-7th-ave-miami-gardens-fl-33169)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

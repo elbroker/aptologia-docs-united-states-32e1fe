@@ -1,0 +1,12 @@
+# 47 Houses for Rent in Jefferson Hills, PA Under $2,000
+
+> Houses for Rent in Jefferson Hills, PA Under $2,000: 47 listings, from $829. Median $1,250/mo. Prices in USD per month. Figures from active listings,…
+
+## Key findings
+
+1. What is the median rent of houses for rent in Jefferson Hills, PA under $2,000? There are 47 houses for rent in Jefferson Hills, PA under $2,000 today. The median rent is $1,250 per month; 8 in 10 are between $928 and $1,765. Per sq ft: $1.10.
+2. How many houses for rent in Jefferson Hills, PA under $2,000 are there? 47 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/jefferson-hills-pa/houses-under-2000](https://www.aptologia.com/us/rent/jefferson-hills-pa/houses-under-2000)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
