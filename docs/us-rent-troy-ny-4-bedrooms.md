@@ -1,0 +1,13 @@
+# 27 4+ Bedroom Apartments for Rent in Troy, NY (from $633)
+
+> 4+ Bedroom Apartments for Rent in Troy, NY: 27 listings, from $633. Median $725/mo. Prices in USD per month. Figures from active listings, without duplicates.
+
+## Data summary
+
+1. What is the median rent of 4+ bedroom apartments for rent in Troy, NY? There are 27 4+ bedroom apartments for rent in Troy, NY today. The median rent is $725 per month; 8 in 10 are between $650 and $3,040. Per sq ft: $0.44.
+2. How many 4+ bedroom apartments for rent in Troy, NY are there? 27 active listings as of December 18, 2026, without duplicates.
+3. 4+ Bedroom Apartments for Rent in Troy, NY: 27 listings, from $633. Median $725/mo. Prices in USD per month. Figures from active listings, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/troy-ny/4-bedrooms](https://www.aptologia.com/us/rent/troy-ny/4-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

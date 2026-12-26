@@ -1,0 +1,12 @@
+# 11 2-Bedroom Houses for Rent in Valley City, ND (from $695)
+
+> 2-Bedroom Houses for Rent in Valley City, ND: 11 listings, from $695. Median $750/mo. Prices in USD per month. Figures from active listings, without…
+
+## Key figures
+
+1. How many 2-bedroom houses for rent in Valley City, ND are there? 11 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 2-bedroom houses for rent in Valley City, ND? There are 11 2-bedroom houses for rent in Valley City, ND today. The median rent is $750 per month; 8 in 10 are between $695 and $895.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/valley-city-nd/2-bedroom-houses](https://www.aptologia.com/us/rent/valley-city-nd/2-bedroom-houses)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

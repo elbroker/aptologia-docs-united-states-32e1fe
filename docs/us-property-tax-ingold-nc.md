@@ -1,0 +1,13 @@
+# Property Taxes in Ingold, NC: $666 a Year (1.99%)
+
+> The typical homeowner in Ingold, NC pays $666 a year in property taxes, or 1.99% of the value of a typical home ($33,400). That is 79% less than the U.S.…
+
+## At a glance
+
+1. Are property taxes high in Ingold? Owners pay 1.99% of home value, against 0.66% in North Carolina and 0.94% nationwide.
+2. How much is property tax on a $300,000 house in Ingold? About $5,982 a year, or $499 a month, at a rate of 1.99%.
+3. How much are property taxes in Ingold? The median is $666 a year, or 1.99% of the home’s value.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/property-tax/ingold-nc](https://www.aptologia.com/us/property-tax/ingold-nc)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

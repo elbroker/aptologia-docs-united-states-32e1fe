@@ -1,0 +1,15 @@
+# Deuel County, NE Population 2025: 1,862
+
+> Deuel County, NE had 1,862 residents on July 1, 2025, up 1.6% (29) since 2020. It ranks 74 of 93 counties in Nebraska.
+
+## What the data shows
+
+1. What is the population of Deuel County, NE? 1,862 as of July 1, 2025.
+2. Is Deuel County growing? Yes. It gained 29 people from 2020 to 2025, +1.6%.
+3. What is the largest city in Deuel County? Chappell, with 839 people.
+4. What is the median household income in Deuel County? $70,096 a year.
+5. Deuel County, NE had 1,862 residents on July 1, 2025, up 1.6% (29) since 2020. It ranks 74 of 93 counties in Nebraska.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/population/deuel-county-ne](https://www.aptologia.com/us/population/deuel-county-ne)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

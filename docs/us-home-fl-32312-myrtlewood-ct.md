@@ -1,0 +1,11 @@
+# Myrtlewood Ct, Tallahassee, FL 32312: Homes & Values
+
+> 5 homes on Myrtlewood Ct, Tallahassee, FL 32312. Median assessed value: $490,961. Built between 1994 and 1995.
+
+## Highlights
+
+1. 5 homes on Myrtlewood Ct, Tallahassee, FL 32312. Median assessed value: $490,961. Built between 1994 and 1995.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/fl/32312/myrtlewood-ct](https://www.aptologia.com/us/home/fl/32312/myrtlewood-ct)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

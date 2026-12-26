@@ -1,0 +1,14 @@
+# 13 Houses for Rent in Simonton, TX (from $1,792)
+
+> Houses for Rent in Simonton, TX: 13 listings, from $1,792. Median $1,900/mo. Prices in USD per month. Figures from active listings, without duplicates.
+
+## Data summary
+
+1. What is the median rent of houses for rent in Simonton, TX? There are 13 houses for rent in Simonton, TX today. The median rent is $1,900 per month; 8 in 10 are between $1,792 and $2,516.
+2. How many houses for rent in Simonton, TX are there? 13 active listings as of December 18, 2026, without duplicates.
+3. How much do you need to earn to rent a house in Simonton, TX? About $76,000 a year before taxes, so the median rent of $1,900 takes 30% of your income.
+4. Houses for Rent in Simonton, TX: 13 listings, from $1,792. Median $1,900/mo. Prices in USD per month. Figures from active listings, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/simonton-tx/houses](https://www.aptologia.com/us/rent/simonton-tx/houses)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

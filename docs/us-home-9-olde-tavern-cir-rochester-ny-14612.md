@@ -1,0 +1,14 @@
+# 9 Olde Tavern Cir, Rochester, NY 14612: Home Value & Facts
+
+> 9 Olde Tavern Cir, Rochester, NY 14612 is a 4-bedroom, 2-bath, 2,540 sq ft single-family home built in 1983. Its assessed value is $391,800.
+
+## Key findings
+
+1. When was 9 Olde Tavern Cir built? It was built in 1983.
+2. What ZIP code is 9 Olde Tavern Cir in? ZIP code 14612, in Monroe County.
+3. 9 Olde Tavern Cir, Rochester, NY 14612 is a 4-bedroom, 2-bath, 2,540 sq ft single-family home built in 1983. Its assessed value is $391,800.
+4. How much is 9 Olde Tavern Cir worth? Its assessed value is $391,800. The price it sells for can be different.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/9-olde-tavern-cir-rochester-ny-14612](https://www.aptologia.com/us/home/9-olde-tavern-cir-rochester-ny-14612)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

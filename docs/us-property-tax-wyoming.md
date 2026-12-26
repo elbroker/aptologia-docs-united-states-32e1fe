@@ -1,0 +1,14 @@
+# Property Taxes in Wyoming: $1,767 a Year (0.57%)
+
+> The typical homeowner in Wyoming pays $1,767 a year in property taxes, or 0.57% of the value of a typical home ($309,700). That is 43% less than the U.S.…
+
+## Data summary
+
+1. Where are property taxes lowest in Wyoming? Sublette County (0.44%), Teton County (0.44%), Lincoln County (0.45%).
+2. Where are property taxes highest in Wyoming? Weston County (0.68%), Washakie County (0.68%), Fremont County (0.62%).
+3. How much is property tax on a $300,000 house in Wyoming? About $1,712 a year, or $143 a month, at a rate of 0.57%.
+4. How much are property taxes in Wyoming? The median is $1,767 a year, or 0.57% of the home’s value.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/property-tax/wyoming](https://www.aptologia.com/us/property-tax/wyoming)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

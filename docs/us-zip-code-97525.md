@@ -1,0 +1,14 @@
+# 97525 ZIP Code: Gold Hill, OR Map, Rent and Income
+
+> 97525 is a ZIP code in Gold Hill, Jackson County, Oregon. 5,129 people live there, with a typical household income of $72,025. The typical rent is $1,209 a…
+
+## Key figures
+
+1. What county is 97525 in? Most of it is in Jackson County, Oregon.
+2. How much is property tax in 97525? The median is $2,430 a year, or 0.54% of the value of a typical home. In Oregon it is 0.81%.
+3. How big is ZIP code 97525? It covers about 108 square miles.
+4. What city is ZIP code 97525 in? 97525 is in Gold Hill, Oregon.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-code/97525](https://www.aptologia.com/us/zip-code/97525)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

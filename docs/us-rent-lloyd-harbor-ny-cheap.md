@@ -1,0 +1,12 @@
+# 19 Cheap Apartments for Rent in Lloyd Harbor, NY Under $2,600
+
+> Cheap Apartments for Rent in Lloyd Harbor, NY: 19 listings, from $1,830. Median $2,200/mo. Prices in USD per month. Figures from active listings, without…
+
+## Highlights
+
+1. How many cheap apartments for rent in Lloyd Harbor, NY are there? 19 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of cheap apartments for rent in Lloyd Harbor, NY? There are 19 cheap apartments for rent in Lloyd Harbor, NY today. The median rent is $2,200 per month; 8 in 10 are between $1,830 and $2,580. Per sq ft: $4.50.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/lloyd-harbor-ny/cheap](https://www.aptologia.com/us/rent/lloyd-harbor-ny/cheap)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

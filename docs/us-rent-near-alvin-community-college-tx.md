@@ -1,0 +1,14 @@
+# Off Campus Housing Near ACC: 111 Apartments for Rent
+
+> 111 rentals within 3 miles of Alvin Community College in Alvin, TX. The typical rent is $1,200 a month; a 1-bedroom is $875. 8 in 10 ask between $799 and…
+
+## Data summary
+
+1. How much is rent near ACC? The typical rent within 3 miles is $1,200 a month, the median of 111 listings in December 2026.
+2. How close are these rentals to ACC? The closest is 0.2 miles away and half of the ones shown are within 0.6 miles in a straight line, about a 12-minute walk.
+3. How much is a 1-bedroom near ACC? $875 a month, the median of 27 one-bedroom rentals.
+4. Where can I find off campus housing near ACC? There are 111 apartments and homes for rent within 3 miles of Alvin Community College, with a typical rent of $1,200 a month and 1-bedrooms at $875. The list above starts with the closest to campus.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/near/alvin-community-college-tx](https://www.aptologia.com/us/rent/near/alvin-community-college-tx)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

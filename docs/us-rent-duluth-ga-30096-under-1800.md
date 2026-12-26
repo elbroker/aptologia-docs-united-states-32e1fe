@@ -1,0 +1,12 @@
+# 215 Apartments for Rent in ZIP 30096 (Duluth area) Under $1,800
+
+> Apartments for Rent in ZIP 30096 (Duluth area) Under $1,800: 215 listings, from $1,020. Median $1,497/mo. Prices in USD per month. Figures from active…
+
+## At a glance
+
+1. What is the median rent of apartments for rent in ZIP 30096 (Duluth area) under $1,800? There are 215 apartments for rent in ZIP 30096 (Duluth area) under $1,800 today. The median rent is $1,497 per month; 8 in 10 are between $1,115 and $1,750. Per sq ft: $1.68.
+2. How many apartments for rent in ZIP 30096 (Duluth area) under $1,800 are there? 215 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/duluth-ga/30096/under-1800](https://www.aptologia.com/us/rent/duluth-ga/30096/under-1800)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

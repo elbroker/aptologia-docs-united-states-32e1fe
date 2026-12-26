@@ -1,0 +1,11 @@
+# NW 16th Ave, Pompano Beach, FL 33064: Homes & Values
+
+> 5 homes on NW 16th Ave, Pompano Beach, FL 33064. Median assessed value: $346,600. Built between 1975 and 1977.
+
+## Highlights
+
+1. 5 homes on NW 16th Ave, Pompano Beach, FL 33064. Median assessed value: $346,600. Built between 1975 and 1977.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/fl/33064/nw-16th-ave](https://www.aptologia.com/us/home/fl/33064/nw-16th-ave)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

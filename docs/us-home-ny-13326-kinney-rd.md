@@ -1,0 +1,11 @@
+# Kinney Rd, Cooperstown, NY 13326: Homes & Values
+
+> 4 homes on Kinney Rd, Cooperstown, NY 13326. Median assessed value: $544,000. Built between 1794 and 2005.
+
+## Highlights
+
+1. 4 homes on Kinney Rd, Cooperstown, NY 13326. Median assessed value: $544,000. Built between 1794 and 2005.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/ny/13326/kinney-rd](https://www.aptologia.com/us/home/ny/13326/kinney-rd)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

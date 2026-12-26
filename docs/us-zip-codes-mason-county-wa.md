@@ -1,0 +1,14 @@
+# Mason County, WA ZIP Codes: Map and List of All 9
+
+> Mason County has 9 ZIP codes, from 98524 to 98592. The one with the most people is 98584, with 40,606. The lowest typical rent is in 98546, at $1,180.
+
+## Highlights
+
+1. Which ZIP codes in Mason County have the cheapest rent? 98546 ($1,180), 98528 ($1,216), 98584 ($1,315).
+2. Mason County has 9 ZIP codes, from 98524 to 98592. The one with the most people is 98584, with 40,606. The lowest typical rent is in 98546, at $1,180.
+3. What is the ZIP code for Mason County, WA? It depends on the address: there are 9. The ones with the most people are 98584, 98528, 98524.
+4. Which ZIP code in Mason County has the highest income? 98592, where the typical household earns $138,370 a year.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-codes/mason-county-wa](https://www.aptologia.com/us/zip-codes/mason-county-wa)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
